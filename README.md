@@ -117,12 +117,3 @@ ls /var/log/netdata
 
 ---
 
-## Screenshots to Include
-- `screenshots/vm-setup.png` → AWS VM setup  
-- `screenshots/docker-ps.png` → Docker container running  
-- `screenshots/dashboard.png` → Netdata dashboard  
-- `screenshots/metrics.png` → CPU/Memory/Disk metrics  
-- `screenshots/alerts.png` → Alerts and charts  
-- `screenshots/logs.png` → Logs from `/var/log/netdata`
-
----
